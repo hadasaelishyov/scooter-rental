@@ -1,0 +1,103 @@
+
+/* רקע כללי וגופן */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e6f2ed; /* רקע בהיר ועדין */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* מיכל כללי */
+.container {
+    padding: 20px;
+
+}
+
+/* כותרת */
+h1 {
+    text-align: center;
+
+    color: #007a3a;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* כותרת משנה */
+h2 {
+    text-align: center;
+    color: #555;
+    font-size: 1.2rem;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+/* אזור הכפתורים */
+.buttons {
+    display: grid;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.button {
+    background-color: #00a550;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.button:hover {
+    background-color: #007a3a;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.button:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(0, 123, 74, 0.4);
+}
+
+/* אנימציה עדינה בעת לחיצה */
+.button:active {
+    transform: scale(0.98);
+}
+
+/* צלמית ניווט צד
+#nav-container {
+    position: fixed;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+} */
+
+/* קישוט כפתורים */
+.button::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.15);
+    transition: opacity 0.3s ease;
+    opacity: 0;
+}
+
+.button:hover::after {
+    opacity: 1;
+}
+
+/* אפקטים נוספים לכפתורים */
+.button:hover {
+    transform: scale(1.05);
+}

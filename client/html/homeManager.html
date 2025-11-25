@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="he">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>דף ניהול</title>
+    <link href="../css/homeManager.css" rel="stylesheet" />
+    <link href="../css/layout.css" rel="stylesheet" />
+    <link href="../css/login.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="container">
+        <div id="nav-container"></div>
+        <main class="main-content">
+            <h1>ברוכים הבאים לממשק הניהול</h1>
+            <h2>בחרו את אחת האפשרויות למטה לניהול ונתונים</h2>
+            <div class="buttons">
+                <button class="button" onclick="navigateTo('index')">ניהול לקוחות</button>
+                <button class="button" onclick="navigateTo('korkinet')">ניהול מוצרים</button>
+                <button class="button" onclick="navigateTo('active_rentals')">השכרות פעילות</button>
+                <button class="button" onclick="navigateTo('old_rentals')">הסטורית השכרות</button>
+                <button class="button" onclick="navigateTo('grafEarn')">הכנסות השנה האחרונה</button>
+            </div>
+        </main>
+        
+        <div id="footer-container"></div>
+    </div>
+    <script src="../js/layout.js"></script> <!-- קישור לקובץ ה-JS שמטפל בניווט והפוטר -->
+
+    <script src="../js/login.js"></script>
+    <script src="../js/homeManager.js"></script>
+</body>
+
+</html>

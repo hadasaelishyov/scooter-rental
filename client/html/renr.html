@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="he">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הזמנה של קורקינט</title>
+    <link href="../css/login.css" rel="stylesheet" />
+    <link href="../css/layout.css" rel="stylesheet" />
+    <link href="../css/rent.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div id="nav-container"></div>
+
+    <header>
+        <h1>פרטי ההזמנה</h1>
+    </header>
+
+    <main>
+        <div id="cardListContainer" class="card-list"></div>
+        <section id="return-section">
+        <div class="container2">
+            <form id="order-form">
+                <div>
+                    <label for="credit-card-number">מספר אשראי:</label>
+                    <input type="text" id="credit-card-number" required maxlength="19"
+                        placeholder="xxxx xxxx xxxx xxxx" />
+                </div>
+                <div>
+                    <label for="expiration-date">תוקף (MM/YY):</label>
+                    <input type="text" id="expiration-date" required maxlength="5" placeholder="MM/YY" />
+                </div>
+                <div>
+                    <label for="cvv">שלוש ספרות (CVV):</label>
+                    <input type="text" id="cvv" required maxlength="3" />
+                </div>
+                <div>
+                    <label for="id-number">תעודת זהות:</label>
+                    <input type="text" id="id-number" required maxlength="9" />
+                </div>
+                <div>
+                    <label for="keep">שמירת פרטי האשראי </label>
+                    <input type="checkbox" id="keep" />
+                </div>
+                <button type="submit">אישור הזמנה</button>
+            </form>
+        </div>
+        <div id="successModal" class="modal">
+            <div class="modal-content">
+                <div class="success-icon">✅</div>
+                <h2>ההזמנה בוצעה בהצלחה!</h2>
+                <button class="close-button">אישור</button>
+            </div>
+        </div>
+    </main>
+    <div id="footer-container"></div>
+    <script src="../js/layout.js"></script> <!-- קישור לקובץ ה-JS שמטפל בניווט והפוטר -->
+    <script src="../js/login.js"></script>    
+
+
+    <script src="../js/rent.js"></script>
+</body>
+
+</html>

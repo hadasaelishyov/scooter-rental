@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הסטורית השכרות</title>
+    <link href="../css/login.css" rel="stylesheet" />
+    <link href="../css/layout.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/old_rentals.css">
+</head>
+<body>
+    <div id="nav-container"></div>
+
+    <h1 style="text-align:center;">הסטורית השכרות</h1>
+    <div class="search" style="display: flex; gap: 10px; margin-bottom: 20px;">
+        <input type="text" id="email-search" placeholder="חפש לפי אימייל..." />
+        <input type="text" id="day-search" placeholder="חפש לפי יום..." />
+        <input type="text" id="month-search" placeholder="חפש לפי חודש..." />
+        <input type="text" id="year-search" placeholder="חפש לפי שנה..." />
+
+    </div>
+
+    <table class="rental-list">
+        <thead>
+            <tr>
+                <th>סך לתשלום</th>
+                <th>שעת סיום</th>
+                <th>תאריך סיום</th>
+                <th>שעת התחלה</th>
+                <th>תאריך התחלה</th>
+                <th>לקוח</th>
+                <th>מוצר</th>
+                <th>פעולות</th>
+            </tr>
+        </thead>
+        <tbody id="rentalsContainer">
+            <!-- השכרות יתווספו כאן באופן דינמי -->
+        </tbody>
+    </table>
+
+    <!-- חלונית להצגת פרטי הלקוח -->
+    <div id="clientDetailsModal" class="modal">
+        <button class="close-modal" id="closeModalBtn">סגור</button>
+        <h3>פרטי לקוח</h3>
+        <p id="clientName"></p>
+        <p id="clientEmail"></p>
+        <p id="clientPhone"></p>
+    </div>
+    <div id="footer-container"></div>
+
+    <script src="../js/layout.js"></script> <!-- קישור לקובץ ה-JS שמטפל בניווט והפוטר -->
+    <script src="../js/login.js"></script>
+    <script src="../js/old_rentals.js"></script>
+</body>
+</html>

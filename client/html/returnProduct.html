@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>החזרת מוצר</title>
+    <link href="../css/login.css" rel="stylesheet" />
+    <link href="../css/layout.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/returnProduct.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+
+</head>
+<body>
+    <div id="nav-container"></div>
+
+
+    <main>
+            <section id="return-section">
+            <h2>:המוצרים שלך להחזרה</h2>
+            <div id="products-list">
+                <!-- כאן יוצגו המוצרים -->
+            </div>
+            <p id="no-products-message" style="display: none;">לא נמצאו מוצרים להחזרה</p>
+        </section>
+    </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3>פרטי החזרת המוצר</h3>
+            <p id="rental-summary"></p>
+            <button id="choose-location-btn">בחר מיקום חדש להחזרה</button>
+            <button id="confirm-return-btn" disabled>אישור החזרה</button>
+        </div>
+    </div>
+    <div id="footer-container"></div>
+    <script src="../js/layout.js"></script> <!-- קישור לקובץ ה-JS שמטפל בניווט והפוטר -->
+    <script src="../js/login.js"></script>
+    <script src="../js/returnProduct.js"></script>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.js"></script>
+
+</body>
+</html>

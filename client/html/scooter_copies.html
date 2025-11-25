@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="he">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>עותקים של קורקינט</title>
+    <link href="../css/login.css" rel="stylesheet" />
+    <link href="../css/scooter_copies.css" rel="stylesheet" />
+    <link href="../css/layout.css" rel="stylesheet" />
+    <link href="../css/korkinet.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.css" />
+
+
+</head>
+
+<body>
+    <div id="nav-container"></div>
+
+    <header>
+        <!-- תוכל לשכפל את הכותרת והניווט מהדף הקודם -->
+    </header>
+
+    <main>
+
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h1 id="title">עותקים של הקורקינט</h1>
+            <button id="add-copy-button">הוסף עותק חדש +</button>
+        </div>
+        <div class="search" style="display: flex; gap: 10px; margin-bottom: 20px;">
+            <input type="text" id="street-search" placeholder="חפש לפי רחוב..." />
+            <input type="text" id="city-search" placeholder="חפש לפי עיר..." />
+        </div>
+        <p id="no-products-message" style="display: none;">לא נמצאו עותקים פנויים להשכרה </p>
+        <div id="delete-dialog" class="dialog">
+            <div class="dialog-content">
+                <span id="close-dialog" class="close2">&times;</span>
+                <p>האם אתה רוצה למחוק מוצר זה?</p>
+                <button id="confirm-delete">אישור</button>
+                <button id="cancel-delete">ביטול</button>
+            </div>
+        </div>
+        <div id="copies-container"></div>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <script src="../js/scooter_copies.js"></script>
+    <script src="../js/layout.js"></script> <!-- קישור לקובץ ה-JS שמטפל בניווט והפוטר -->
+    <script src="../js/login.js"></script>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-control-geocoder/dist/Control.Geocoder.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.plugin.autotable.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.plugin.fromHTML.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.plugin.addhtml.min.js"></script>
+
+
+
+</body>
+
+</html>

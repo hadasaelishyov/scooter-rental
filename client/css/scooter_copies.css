@@ -1,0 +1,199 @@
+h1 {
+    margin-left: 40%;
+}
+
+body {
+    position: relative;
+    padding: 20px;
+
+}
+.search{
+    margin-left: 35%;
+}
+
+.copy-item {
+    display: flex;
+    justify-content: space-between;
+    /* מוודא שהכפתורים יישארו בצד שמאל והכתובת בצד ימין */
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: #f8f8f8;
+    border: 1px solid #ccc;
+    height: 45px;
+    border-radius: 8px;
+    text-align: right;
+    /* לכתובת */
+}
+
+.address {
+    position: absolute;
+    width: 60%;
+    margin-left: 30%;
+    flex-grow: 1;
+    text-align: right;
+    /* יישור כתובת לימין */
+}
+
+.left-buttons {
+    padding-left: 5%;
+    display: flex;
+    gap: 10px;
+    /* רווח בין הכפתורים */
+    justify-content: flex-start;
+    /* מוודא שהכפתורים נשארים בצד שמאל */
+    flex-shrink: 0;
+    /* שומר על הכפתורים מלהצטמצם */
+}
+
+
+
+.copy-item button {
+    background-color: #4CAF50;
+    /* צבע ירוק */
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.copy-item button:hover {
+    background-color: #45a049;
+}
+
+
+
+
+.delete-icon2{
+    cursor: pointer;
+}
+
+
+
+
+.copy-item {
+    background-color: #f8f8f8;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-between;
+    /* הפרדת הטקסט מימין והכפתור משמאל */
+    align-items: center;
+    text-align: right;
+    /* טקסט מיושר לימין */
+}
+
+
+
+.map-overlay {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    border: 2px solid #ccc;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    /* להבטיח שהחלון יהיה מעל כל התוכן */
+}
+
+.map-overlay iframe {
+    width: 400px;
+    /* רוחב iframe */
+    height: 300px;
+    /* גובה iframe */
+}
+
+.map-overlay button {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #28a745;
+    /* צבע ירוק */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.map-overlay button:hover {
+    background-color: #218838;
+    /* צבע כהה יותר בעת ריחוף */
+}
+
+#map {
+    height: 400px;
+    /* גובה המפה */
+    width: 500px;
+}
+
+#add-copy-button {
+    background-color: #4CAF50;
+    /* צבע רקע ירוק */
+    color: white;
+    /* צבע טקסט לבן */
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center;
+    /* יישור של האייקון והטקסט באותו קו */
+    margin-right: 20px;
+}
+
+#add-copy-button:hover {
+    background-color: #45a049;
+    /* שינוי צבע בריחוף */
+}
+
+
+
+#add-copy-button i {
+    margin-left: 8px;
+    /* רווח בין האייקון לטקסט */
+}
+
+.order-btn {
+    background-color: #ff5722;
+    /* צבע רקע */
+}
+
+.order-btn:hover {
+    background-color: #e64a19;
+    /* צבע כהה יותר בעת ריחוף */
+}
+
+#city-search,
+#street-search {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 200px;
+    font-size: 16px;
+}
+
+#city-search:focus,
+#street-search:focus {
+    border-color: #4CAF50;
+    /* צבע גבול בעת פוקוס */
+    outline: none;
+    /* הסרת קו התיחום */
+}
+
+#text_not_found {
+    font-size: 20px;
+    margin-left: 10%;
+    color: #4CAF50;
+}
+#no-products-message{
+    text-align: center;
+    font-size: 25px;
+}

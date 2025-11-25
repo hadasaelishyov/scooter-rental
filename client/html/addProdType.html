@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Add Product Type</title>
+    <link href="../css/layout.css" rel="stylesheet" />
+    <link href="../css/login.css" rel="stylesheet" />
+    <link href="../css/addProdType.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- <script type="module" src="../js/addProd.js"></script> -->
+    <div id="nav-container"></div>
+    <div class="container">
+        <h1>הוסף מוצר חדש</h1>
+        <form id="uploadForm" enctype="multipart/form-data">
+            <label for="product">בחר סוג מוצר:</label>
+            <select id="product" name="product" required>
+            </select>
+
+            <label for="description">תיאור המוצר:</label>
+            <input type="text" id="description" name="description" required>
+
+            <label for="price">מחיר:</label>
+            <input type="number" id="price" name="price" step="0.01" required>
+
+            <label for="quantity">כמות במלאי:</label>
+            <input type="number" id="quantity" name="quantity" required>
+
+            <label for="image">העלאת תמונה</label>
+            <input type="file" id="image" name="image" accept="image/*" required>
+
+            <button type="submit">הוסף סוג מוצר</button>
+        </form>
+
+    </div>
+    <div id="footer-container"></div>
+    <script src="../js/addProd.js"></script>
+    <script src="../js/layout.js"></script>
+    <script src="../js//login.js"></script>
+</body>
+
+</html>

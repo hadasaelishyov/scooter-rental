@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../css/korkinet.css" rel="stylesheet" />
+    <link href="../css/layout.css" rel="stylesheet" />
+    <link href="../css/login.css" rel="stylesheet" />
+    <title>קורקינט</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <div id="nav-container"></div>
+        <main>
+            <header>
+                <h1 class="head" onclick="m()">מוצרים להשכרה</h1>
+            </header>
+            <div class="sortsAndFilters">
+                <div class="sort-container">
+                    <select id="sort-by">
+                        <option value="default">ברירת מחדל</option>
+                        <option value="low-to-high">מחיר נמוך לגבוה</option>
+                        <option value="high-to-low">מחיר גבוה לנמוך</option>
+                    </select>
+                    <label class="label" for="sort-by">:מיין לפי</label>
+
+                </div>
+                <div class="filter-container">
+                <select id="filter-by" class="filter-select">
+                    <option value="all">הצג הכל</option>
+                    <option value="bicycle">אופניים</option>
+                    <option value="scooter">קורקינט</option>
+                    <option value="other">אחר</option>
+                </select>
+                <label class="label" for="filter-by">:סנן</label>
+                </div>
+
+            </div>
+            <div class="picture-container">
+                <!-- מיכל הקורקינטים שיתעדכן בצורה דינמית -->
+            </div>
+
+        </main>
+        <div id="footer-container"></div>
+    </div>
+    <!-- Modal -->
+    <div id="updateModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>עדכן מחיר</h2>
+            <input type="number" id="newPrice" placeholder="הכנס מחיר חדש" />
+            <button id="savePriceBtn">שמור</button>
+        </div>
+    </div>
+    <!-- חלון הדיאלוג -->
+    <div id="delete-dialog" class="dialog">
+        <div class="dialog-content">
+            <span id="close-dialog" class="close2">&times;</span>
+            <p>האם אתה רוצה למחוק מוצר זה?</p>
+            <button id="confirm-delete">אישור</button>
+            <button id="cancel-delete">ביטול</button>
+        </div>
+    </div>
+
+    <!-- קישור לקובץ ה-JS החיצוני -->
+    <script src="../js/korkinet.js"></script>
+    <script src="../js/layout.js"></script> <!-- קישור לקובץ ה-JS שמטפל בניווט והפוטר -->
+    <script src="../js/login.js"></script>
+</body>
+
+</html>

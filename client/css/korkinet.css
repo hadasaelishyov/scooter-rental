@@ -1,0 +1,309 @@
+/* עיצוב כללי */
+/* korkinet.css */
+body {
+    background-color: rgb(255, 255, 255);
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    margin-left: 40%;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+
+
+}
+
+/* עיצוב מיכל התמונות */
+.picture-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+}
+
+/* עיצוב כל קורקינט */
+.scooter-item {
+    position: relative;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    text-align: center;
+    width: 200px;
+}
+
+.scooter-item img {
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+.scooter-info {
+    margin-top: 10px;
+}
+
+.scooter-info p {
+    margin: 5px 0;
+    color: #333;
+}
+
+/* עיצוב המיון */
+ .sort-container,.filter-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 16px;
+} 
+/* #sort-by{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    background-color: #f8f8f8;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.sort-container label {
+    margin-right: 10px;
+}
+
+.sort-container select {
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    font-size: 16px;
+}  */
+
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    cursor: pointer;
+}
+
+.buttonUpdate {
+    background-color: #28a745;
+    /* ירוק בהיר */
+    color: white;
+    border: 1px solid #28a745;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: auto;
+    /* מביא את הכפתור לתחתית */
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.buttonUpdate:hover {
+    background-color: #218838;
+    /* ירוק כהה יותר */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    /* הצללה קטנה */
+}
+
+.delete-icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+    font-size: 20px;
+    /* גודל האייקון */
+}
+
+.dialog {
+    display: none;
+    /* לא מוצג כברירת מחדל */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* רקע שקוף */
+}
+
+.dialog-content {
+    background-color: #ffffff;
+    /* צבע הרקע של החלון */
+    border-radius: 8px;
+    /* פינות מעוגלות */
+    padding: 20px;
+    /* רווח פנימי */
+    width: 400px;
+    /* רוחב החלון */
+    max-width: 80%;
+    /* רוחב מקסימלי */
+    margin: 15% auto;
+    /* מרכז את החלון במסך */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    /* צל */
+    text-align: center;
+    /* טקסט במרכז */
+}
+
+
+
+.close2 {
+    color: #aaa;
+    /* צבע לאייקון סגירה */
+    float: right;
+    /* מיקום מימין */
+    font-size: 28px;
+    /* גודל הגופן */
+    font-weight: bold;
+    /* עיצוב מודגש */
+}
+
+.close2:hover,
+.close2:focus {
+    color: black;
+    /* צבע משתנה כאשר העכבר על האייקון */
+    text-decoration: none;
+    /* בלי קו תחתון */
+    cursor: pointer;
+    /* סמן על העכבר */
+}
+
+.confirm-delete,
+.cancel-delete {
+    background-color: #4CAF50;
+    /* צבע רקע כפתור */
+    border: none;
+    /* בלי גבול */
+    color: white;
+    /* צבע טקסט */
+    padding: 10px 20px;
+    /* רווח פנימי בכפתור */
+    text-align: center;
+    /* טקסט במרכז */
+    text-decoration: none;
+    /* בלי קו תחתון */
+    display: inline-block;
+    /* התנהגות כפתור */
+    font-size: 16px;
+    /* גודל הגופן */
+    margin: 10px 5px;
+    /* רווח בין הכפתורים */
+    border-radius: 5px;
+    /* פינות מעוגלות */
+    cursor: pointer;
+    /* סמן על העכבר */
+    transition: background-color 0.3s;
+    /* אנימציה לשינוי צבע */
+}
+
+.cancel-delete:hover,
+.confirm-delete.close:hover {
+    background-color: #45a049;
+    /* שינוי צבע כשמעל הכפתור */
+}
+
+.filter-select ,#sort-by{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    background-color: #f8f8f8;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.label{
+    margin-left: 20px;
+    margin-bottom: 35px;
+    font-weight: bold;
+    color: #555;
+}
+.filter-sort label {
+    margin-right: 10px;
+}
+
+.filter-sort select {
+    padding: 5px;
+    border-radius: 3px;
+    border: 1px solid #ccc;
+}
+
+.sortsAndFilters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+
+}
+
+.new-product-btn {
+    background-color: #4CAF50; /* צבע רקע ירוק */
+    color: white; /* צבע טקסט לבן */
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center; /* יישור של האייקון והטקסט באותו קו */
+}
+
+.new-product-btn i {
+    margin-left: 8px; /* רווח בין האייקון לטקסט */
+}
+
+.new-product-btn:hover {
+    background-color: #45a049; /* שינוי צבע בריחוף */
+}
+
+/* עיצוב הכותרת והכפתור במבנה גמיש */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+/* הגדלת div של מוצר בריחוף */
+.scooter-item:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+/* שינוי צורת העכבר לרמז ללחיצה */
+.scooter-item img {
+    cursor: pointer;
+}

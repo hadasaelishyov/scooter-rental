@@ -1,0 +1,125 @@
+/* login.css */
+/* עיצוב הפופ-אפ גדול יותר ומרווח יותר */
+.login-popup {
+    display: none;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #f9f9f9; /* צבע רקע רך יותר */
+    padding: 40px; /* ריווח גדול יותר */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* הצללה מעט יותר חזקה */
+    z-index: 1000;
+    width: 400px; /* גודל רחב יותר */
+    border-radius: 15px; /* פינות עגולות יותר */
+    transition: transform 0.3s ease-in-out; /* אנימציה עדינה בפתיחה */
+}
+
+.login-popup.active {
+    display: block;
+    transform: translate(-50%, -50%) scale(1.05); /* הגדלה קלה בזמן הפתיחה */
+}
+
+.login-popup .close-btn {
+    position: absolute;
+    top: 15px; /* מרחק מעט יותר מהתקרה */
+    right: 15px;
+    cursor: pointer;
+    font-size: 20px; /* גודל טקסט גדול יותר */
+    color: #333; /* צבע יותר בולט */
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* רקע כהה יותר */
+    z-index: 999;
+}
+
+.overlay.active {
+    display: block;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"] {
+    padding: 12px; /* ריווח פנימי גדול יותר */
+    margin-bottom: 20px; /* ריווח ביניהם גדול יותר */
+    border: 1px solid #ccc;
+    border-radius: 6px; /* פינות עגולות יותר */
+    font-size: 16px;
+    width: 100%;
+    transition: border-color 0.3s ease; /* אנימציה רכה על שולי הקלט */
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="tel"]:focus {
+    border-color: #4CAF50; /* צבע גבול בעת פוקוס */
+    outline: none; /* הסרת קו התיחום */
+}
+
+button {
+    padding: 12px; /* ריווח פנימי גדול יותר */
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px; /* פינות עגולות יותר */
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+button:active {
+    background-color: #3e8e41;
+}
+.success-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.success-container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #333;
+    cursor: pointer;
+}

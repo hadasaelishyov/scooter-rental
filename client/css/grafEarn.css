@@ -1,0 +1,19 @@
+.chart-container {
+    position: relative;
+    width: 95%;
+    height: 80vh;
+    /* משתמש ב-80% מגובה הדפדפן */
+    max-height: 500px
+    /* אפשר להגביל את הגובה המקסימלי */
+    /* זה ימנע התפשטות */
+}
+
+#revenueChart {
+    width: 100%;
+    height: 100%;
+    /* תן לגרף למלא את המיכל */
+}
+h2{
+    text-align: center;
+    font-size: 30px;
+}
